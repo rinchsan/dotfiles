@@ -45,9 +45,10 @@ configstore
 .claude/paste-cache/
 .claude/plans/
 .claude/plugins/
-.claude/policy-limits.json
+.claude/policy-limits.json*
 .claude/projects/
-.claude/remote-settings.json
+.claude/remote-settings.json*
+.claude/remote-settings-consent.json
 .claude/sessions/
 .claude/settings.local.json
 .claude/shell-snapshots/
