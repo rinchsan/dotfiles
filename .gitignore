@@ -49,9 +49,11 @@ configstore
 .claude/projects/
 .claude/remote-settings.json*
 .claude/remote-settings-consent.json
+.claude/rm-guard/
 .claude/sessions/
 .claude/settings.local.json
 .claude/shell-snapshots/
+.claude/skills/.trash/
 .claude/skills/skill-stocktake/results.json
 .claude/skills/synced/
 .claude/state/
